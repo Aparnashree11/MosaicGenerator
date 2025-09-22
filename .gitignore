@@ -1,0 +1,25 @@
+# Evaluation and test outputs
+mosaic_evaluation/examples/
+color_shift_outputs/
+downloads/
+temp_*/
+full_spectrum_tiles/
+image/
+mixed/
+nature_tiles/
+test/
+unsplash/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
